@@ -11,11 +11,9 @@ incidents in British Columbia from 1950 to 2025.
 Users can select a year range and wildfire cause to explore wildfire
 incident records through interactive visualizations and tables.
 
-This application was developed for STAT 545 Assignment B3.
-
 ## Main Features
 
-There are three main features of this application:
+According to the instruction we have there are three main features in the application:
 
 - **Feature 1: Dynamic Plot**  
   A bar plot showing the annual number of wildfire incidents that
